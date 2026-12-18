@@ -306,20 +306,20 @@
 
   // local fallback used when the GitHub API is unreachable (offline / blocked / preview).
   // replaced by live API data as soon as the request succeeds.
-  var FB_VER = 'v2.0.0';
-  var FB_DATE = '2026-10-29T09:02:12Z';
+  var FB_VER = 'v2.1.0';
+  var FB_DATE = '2026-12-18T09:07:14Z';
   var FB_BASE = 'https://github.com/' + REPO + '/releases/download/' + FB_VER + '/';
   var FALLBACK = {
     tag_name: FB_VER, published_at: FB_DATE, _fallback: true,
     assets: [
-      { name:'podz-ai-2.0.0-win-x64-setup.exe',   browser_download_url: FB_BASE + 'podz-ai-2.0.0-win-x64-setup.exe' },
-      { name:'podz-ai-2.0.0-win-x64.zip',         browser_download_url: FB_BASE + 'podz-ai-2.0.0-win-x64.zip' },
-      { name:'podz-ai-2.0.0-win-arm64-setup.exe', browser_download_url: FB_BASE + 'podz-ai-2.0.0-win-arm64-setup.exe' },
-      { name:'podz-ai-2.0.0-win-arm64.zip',       browser_download_url: FB_BASE + 'podz-ai-2.0.0-win-arm64.zip' },
-      { name:'podz-ai-2.0.0-osx-arm64.pkg',       browser_download_url: FB_BASE + 'podz-ai-2.0.0-osx-arm64.pkg' },
-      { name:'podz-ai-2.0.0-osx-x64.pkg',         browser_download_url: FB_BASE + 'podz-ai-2.0.0-osx-x64.pkg' },
-      { name:'podz-ai-2.0.0-linux-x64.deb',       browser_download_url: FB_BASE + 'podz-ai-2.0.0-linux-x64.deb' },
-      { name:'podz-ai-2.0.0-linux-arm64.deb',     browser_download_url: FB_BASE + 'podz-ai-2.0.0-linux-arm64.deb' }
+      { name:'podz-ai-2.1.0-win-x64-setup.exe',   browser_download_url: FB_BASE + 'podz-ai-2.1.0-win-x64-setup.exe' },
+      { name:'podz-ai-2.1.0-win-x64.zip',         browser_download_url: FB_BASE + 'podz-ai-2.1.0-win-x64.zip' },
+      { name:'podz-ai-2.1.0-win-arm64-setup.exe', browser_download_url: FB_BASE + 'podz-ai-2.1.0-win-arm64-setup.exe' },
+      { name:'podz-ai-2.1.0-win-arm64.zip',       browser_download_url: FB_BASE + 'podz-ai-2.1.0-win-arm64.zip' },
+      { name:'podz-ai-2.1.0-osx-arm64.pkg',       browser_download_url: FB_BASE + 'podz-ai-2.1.0-osx-arm64.pkg' },
+      { name:'podz-ai-2.1.0-osx-x64.pkg',         browser_download_url: FB_BASE + 'podz-ai-2.1.0-osx-x64.pkg' },
+      { name:'podz-ai-2.1.0-linux-x64.deb',       browser_download_url: FB_BASE + 'podz-ai-2.1.0-linux-x64.deb' },
+      { name:'podz-ai-2.1.0-linux-arm64.deb',     browser_download_url: FB_BASE + 'podz-ai-2.1.0-linux-arm64.deb' }
     ]
   };
 
